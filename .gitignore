@@ -1,23 +1,147 @@
-### AL ###
-#Template for AL projects for Dynamics 365 Business Central
-#launch.json folder
-.vscode/
-#Cache folder
-.alcache/
-#Symbols folder
-.alpackages/
-#Snapshots folder
-.snapshots/
-#Testing Output folder
-.output/
-#Extension App-file
-*.app
-#Rapid Application Development File
-rad.json
-#Translation Base-file
-*.g.xlf
-#License-files
-*.bclicense
-*.flf
-#Test results file
-TestResults.xml
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shokaro - Best Deals India</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    padding: 20px;
+}
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+.header {
+    background: #232f3e;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+h1 {
+    font-size: 2em;
+}
+.tagline {
+    color: #ff9900;
+    margin-top: 10px;
+}
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+.product-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+}
+.product-title {
+    font-size: 1.2em;
+    margin: 15px 0 10px;
+    color: #232f3e;
+}
+.price {
+    color: #B12704;
+    font-size: 1.3em;
+    font-weight: bold;
+    margin: 10px 0;
+}
+.btn {
+    display: inline-block;
+    background: #ff9900;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+}
+.btn:hover {
+    background: #e68900;
+}
+.category {
+    color: #666;
+    font-size: 0.9em;
+}
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    color: #666;
+}
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>🛍️ Shokaro</h1>
+        <p class="tagline">Best Deals & Recommendations - India</p>
+    </div>
+
+    <div class="product-grid">
+        <!-- Product 1 -->
+        <div class="product-card">
+            <div class="category">🎧 Earphones</div>
+            <div class="product-title">boAt Bassheads 100</div>
+            <div class="price">₹399</div>
+            <p>Best wired earphones under ₹500. Deep bass, 1 year warranty.</p>
+            <a href="#" class="btn">Buy on Amazon →</a>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+            <div class="category">🔊 Speakers</div>
+            <div class="product-title">boAt Stone 260</div>
+            <div class="price">₹1,299</div>
+            <p>Portable Bluetooth speaker, 5W RMS, 6 hours playback.</p>
+            <a href="#" class="btn">Buy on Amazon →</a>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+            <div class="category">📱 Accessories</div>
+            <div class="product-title">MI 10000mAH Power Bank</div>
+            <div class="price">₹799</div>
+            <p>Fast charging, compact design, dual output.</p>
+            <a href="#" class="btn">Buy on Amazon →</a>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card">
+            <div class="category">⌚ Smartwatch</div>
+            <div class="product-title">Noise ColorFit Icon 2</div>
+            <div class="price">₹1,499</div>
+            <p>1.4" display, 7 days battery, IP67 waterproof.</p>
+            <a href="#" class="btn">Buy on Amazon →</a>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>© 2025 Shokaro | Best Deals in India</p>
+        <p>We are a participant in the Amazon Associates Program.</p>
+    </div>
+</div>
+
+</body>
+</html>
